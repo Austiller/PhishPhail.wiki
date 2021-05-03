@@ -20,7 +20,21 @@ Keep track of brands/keywords specific to your use-cases.
 ### View Model Details:
 > ![](https://i.imgur.com/HZ1Oogo.png)
 
-
+### Requirements:
+certstream==1.10
+Django>=2.1.3
+pandas==1.2.4
+django-background-tasks==1.2.5
+django-crispy-forms==1.7.2
+django-filter==2.2.0
+psycopg2==2.7.7
+python-Levenshtein==0.12.0
+scikit-learn==0.20.0
+scipy==1.1.0
+sklearn==0.0
+StringDist==1.0.9
+tldextract==2.2.0
+XlsxWriter==1.1.2
 
 ### Coming Soon:
 
