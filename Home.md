@@ -18,7 +18,7 @@ Keep track of brands/keywords specific to your use-cases.
 >![Manage Tracked Brands](https://i.imgur.com/ury10jU.png)
 
 ### You can Manage multiple models
-> ![Manage Models](https://i.imgur.com/C1ICp7m.png)
+> ![Manage Models](https://i.imgur.com/4dna9Sb.png)
 
 ### View Model Details:
 > ![](https://i.imgur.com/BPdMgM9.png)
