@@ -42,6 +42,9 @@ Keep track of brands/keywords specific to your use-cases.
 * StringDist==1.0.9
 * tldextract==2.2.0
 * XlsxWriter==1.1.2
+* redis==3.5.3
+* celery==5.0.5
+* django-taggit==1.4.0
 
 ### Coming Soon:
 
