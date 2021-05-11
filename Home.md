@@ -1,6 +1,7 @@
 PhishPhail is a work-in-progress django web-app that allows you to create ML models to identify potentially malicious sites via certstreams.
 
 
+Recently add support for tags, brand and keyword management
 
 ### Listing of FQDN's Found
 View the FQDN's, Domains and Subdomains identified by the model in real time. You can even download reporting data in CSV file-format
@@ -18,10 +19,10 @@ Keep track of brands/keywords specific to your use-cases.
 >![Manage Tracked Brands](https://i.imgur.com/ury10jU.png)
 
 ### You can Manage multiple models
-> ![Manage Models](https://i.imgur.com/4dna9Sb.png)
+>![Manage Models](https://i.imgur.com/4dna9Sb.png)
 
 ### View Model Details:
-> ![](https://i.imgur.com/9A8onXR.png)
+>![](https://i.imgur.com/9A8onXR.png)
 
 ### Update Training Sets:
 >![update training sets](https://i.imgur.com/dc5YPyD.png)
