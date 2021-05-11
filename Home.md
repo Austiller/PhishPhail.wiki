@@ -21,7 +21,7 @@ Keep track of brands/keywords specific to your use-cases.
 > ![Manage Models](https://i.imgur.com/4dna9Sb.png)
 
 ### View Model Details:
-> ![](https://i.imgur.com/BPdMgM9.png)
+> ![](https://i.imgur.com/9A8onXR.png)
 
 ### Update Training Sets:
 >![update training sets](https://i.imgur.com/dc5YPyD.png)
