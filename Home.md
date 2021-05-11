@@ -12,13 +12,17 @@ View the FQDN's, Domains and Subdomains identified by the model in real time. Yo
 Keep track of brands/keywords specific to your use-cases.
 > ![FQDN Details](https://i.imgur.com/dvbm6RC.png)
 
+## Add/Manage Keywords
+![Manage Keywords](https://i.imgur.com/0BGVDen.png)
 
+### Add/Manage Brands 
+![Manage Tracked Brands](https://i.imgur.com/ury10jU.png)
 
 ### You can Manage multiple models
 > ![Manage Models](https://i.imgur.com/C1ICp7m.png)
 
 ### View Model Details:
-> ![](https://i.imgur.com/HZ1Oogo.png)
+> ![](https://i.imgur.com/96lrXFO.png)
 
 ### Requirements:
 * certstream==1.10
