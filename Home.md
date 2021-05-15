@@ -5,18 +5,28 @@ Recently add support for tags, brand and keyword management
 
 ### Listing of FQDN's Found
 View the FQDN's, Domains and Subdomains identified by the model in real time. You can even download reporting data in CSV file-format
-> ![FQDN List](https://i.imgur.com/5J41n2s.png)
+> ![FQDN List](https://i.imgur.com/COesdIM.png)
 
 
 ### View FQDN details, including associated keywords and brands.
-Keep track of brands/keywords specific to your use-cases.
-> ![FQDN Details](https://i.imgur.com/dvbm6RC.png)
+> ![FQDN Details](https://i.imgur.com/39ghVmp.png)
 
 ### Add/Manage Keywords
->![Manage Keywords](https://i.imgur.com/0BGVDen.png)
+Add, remove and tag keywords commonly associated with phishing urls, e.g. giftcard, ipod,winner etc
+>![Manage Keywords](https://i.imgur.com/aRIOCZW.png)
 
 ### Add/Manage Brands 
->![Manage Tracked Brands](https://i.imgur.com/ury10jU.png)
+Keep track of brands specific to your use-cases
+>![Manage Tracked Brands](https://i.imgur.com/RJSrAPD.png)
+
+### Add/Manage Squated Words
+Add, remove or tag words that are often squated 
+>![Manage Frequently Squated Words](https://i.imgur.com/0QwNiLL.png)
+
+### View/Manage Tags
+View other keywords, brands and squated words that share the same tag.
+>![Manage Frequently Squated Words](https://i.imgur.com/VDtVcqw.png)
+
 
 ### You can Manage multiple models
 >![Manage Models](https://i.imgur.com/4dna9Sb.png)
