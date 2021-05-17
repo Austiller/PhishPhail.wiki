@@ -9,8 +9,8 @@ View the FQDN's, Domains and Subdomains identified by the model in real time. Yo
 
 
 ### View FQDN details, including associated keywords and brands.
-View associated brands, tags and keywords with the found FQDN. 
-> ![FQDN Details](https://i.imgur.com/m7PXPIw.png)
+View associated brands, tags and keywords with the found FQDN. PhishPhail is capable of identifying brands and keywords that have also been squated.  
+> ![FQDN Details](https://i.imgur.com/6ivJYU3.png)
 
 ### Add/Manage Keywords
 Add, remove and tag keywords commonly associated with phishing urls, e.g. giftcard, ipod,winner etc
