@@ -9,7 +9,8 @@ View the FQDN's, Domains and Subdomains identified by the model in real time. Yo
 
 
 ### View FQDN details, including associated keywords and brands.
-> ![FQDN Details](https://i.imgur.com/39ghVmp.png)
+View associated brands, tags and keywords with the found FQDN. 
+> ![https://i.imgur.com/m7PXPIw.png)
 
 ### Add/Manage Keywords
 Add, remove and tag keywords commonly associated with phishing urls, e.g. giftcard, ipod,winner etc
